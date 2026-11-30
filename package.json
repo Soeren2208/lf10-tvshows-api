@@ -1,0 +1,16 @@
+{
+  "name": "lf10-tvshows-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini-Server für das TV-Serien-Tutorial (Lernfeld 10, Angular)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "slow": "node server.mjs --delay=1500",
+    "flaky": "node server.mjs --failure-rate=0.4",
+    "test": "node --test"
+  }
+}
